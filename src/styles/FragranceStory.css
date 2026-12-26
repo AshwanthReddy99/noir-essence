@@ -1,0 +1,133 @@
+
+.fragrance-story {
+  position: relative;
+  height: 100svh;
+  min-height: 600px;
+  overflow: hidden;
+  background: #080808;
+  isolation: isolate;
+}
+
+.story-glow {
+  position: absolute;
+  width: 55vw;
+  height: 55vw;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-color: #604021;
+  filter: blur(130px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.story-heading {
+  position: absolute;
+  top: 110px;
+  width: 100%;
+  text-align: center;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 6px;
+  z-index: 5;
+}
+
+.story-bottle {
+  position: absolute;
+  width: 65%;
+  height: 90%;
+  left: 17.5%;
+  top: 5%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.story-text {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  max-width: 390px;
+}
+
+.story-text-one {
+  left: 8%;
+}
+
+.story-text-two {
+  right: 8%;
+  opacity: 0;
+}
+
+.story-text-three {
+  left: 8%;
+  opacity: 0;
+}
+
+.story-text span {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.story-text h2 {
+  font-size: clamp(55px, 7vw, 110px);
+  line-height: 0.85;
+  margin: 25px 0;
+}
+
+.story-text p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+  max-width: 280px;
+}
+
+.story-bottom {
+  position: absolute;
+  bottom: 35px;
+  width: 100%;
+  text-align: center;
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+@media (max-width: 768px) {
+  .story-heading {
+    top: 90px;
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  .story-bottle {
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 65%;
+  }
+
+  .story-text {
+    top: auto;
+    bottom: 70px;
+    left: 8%;
+    right: 8%;
+    transform: none;
+  }
+
+  .story-text h2 {
+    font-size: 48px;
+    margin: 15px 0;
+  }
+
+  .story-text p {
+    font-size: 11px;
+  }
+
+  .story-bottom {
+    bottom: 20px;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+}

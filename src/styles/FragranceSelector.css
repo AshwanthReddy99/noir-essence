@@ -1,0 +1,268 @@
+
+.fragrance-selector {
+  position: relative;
+  min-height: 100svh;
+  padding: 120px 8% 80px;
+  background: #080808;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.selector-glow {
+  position: absolute;
+  width: 850px;
+  height: 850px;
+  left: -150px;
+  top: 0;
+  background: var(--product-glow);
+  filter: blur(180px);
+  opacity: 0.45;
+  border-radius: 50%;
+  transition: background 1s ease;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.selector-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.selector-header span {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+.selector-header h2 {
+  font-size: clamp(42px, 6vw, 85px);
+  margin-top: 12px;
+}
+
+.selector-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.selector-visual {
+  position: relative;
+  height: 590px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-number {
+  position: absolute;
+  font-family: var(--heading-font);
+  font-size: clamp(180px, 25vw, 380px);
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(201, 164, 92, 0.16);
+  pointer-events: none;
+}
+
+.selector-ring {
+  position: absolute;
+  width: 85%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(201, 164, 92, 0.15);
+  border-radius: 50%;
+}
+
+.selector-canvas {
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.selector-arrows {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  z-index: 3;
+}
+
+.selector-arrows button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid #51422c;
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+  transition: 0.3s;
+}
+
+.selector-arrows button:hover {
+  background: var(--gold);
+  color: #080808;
+}
+
+.selector-arrows span {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 3px;
+}
+
+.selector-subtitle {
+  font-size: 10px;
+  color: var(--product-accent);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.selector-info h3 {
+  font-size: clamp(48px, 6vw, 90px);
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.selector-description {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 2;
+  max-width: 440px;
+}
+
+.selector-notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0 35px;
+}
+
+.selector-notes span {
+  padding: 10px 15px;
+  border: 1px solid #39322a;
+  color: var(--product-accent);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.selector-options {
+  margin-bottom: 30px;
+}
+
+.selector-options p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.fragrance-colors {
+  display: flex;
+  gap: 18px;
+}
+
+.fragrance-colors button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--swatch);
+  border: 1px solid #756349;
+  transition: 0.3s;
+}
+
+.fragrance-colors button.selected {
+  outline: 1px solid var(--gold);
+  outline-offset: 5px;
+}
+
+.fragrance-colors button:hover {
+  transform: scale(1.1);
+}
+
+.size-options {
+  display: flex;
+  gap: 12px;
+}
+
+.size-options button {
+  background: transparent;
+  border: 1px solid #39322a;
+  padding: 14px 20px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.size-options button.selected,
+.size-options button:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(201, 164, 92, 0.06);
+}
+
+.selector-purchase {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  padding-top: 25px;
+  border-top: 1px solid #39322a;
+}
+
+.selector-purchase > span {
+  font-family: var(--heading-font);
+  font-size: 36px;
+  color: var(--product-accent);
+}
+
+.selector-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 18px 25px;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: #080808;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.selector-add:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+@media (max-width: 900px) {
+  .selector-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .selector-visual {
+    height: 450px;
+  }
+
+  .selector-info {
+    max-width: 550px;
+    width: 100%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .fragrance-selector {
+    padding: 100px 6% 60px;
+  }
+
+  .selector-visual {
+    height: 380px;
+  }
+
+  .size-options button {
+    padding: 12px 15px;
+  }
+}

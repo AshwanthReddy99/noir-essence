@@ -1,0 +1,206 @@
+
+.hero {
+  position: relative;
+  min-height: 850px;
+  height: 100svh;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    #382317 0%,
+    #160e0a 38%,
+    #080808 75%
+  );
+}
+
+.hero-glow {
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(201, 164, 92, 0.17),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.hero-ring {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(201, 164, 92, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ring-one {
+  width: 520px;
+  height: 520px;
+}
+
+.ring-two {
+  width: 650px;
+  height: 650px;
+}
+
+.hero-tag {
+  position: absolute;
+  top: 125px;
+  width: 100%;
+  text-align: center;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 6px;
+  z-index: 3;
+}
+
+.hero-title {
+  position: absolute;
+  top: 44%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(75px, 13vw, 200px);
+  line-height: 0.8;
+  letter-spacing: -5px;
+  text-align: center;
+  color: var(--ivory);
+  width: 100%;
+  pointer-events: none;
+}
+
+.hero-title span {
+  display: block;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(201, 164, 92, 0.65);
+}
+
+.perfume-scene {
+  position: absolute;
+  width: 100%;
+  height: 72%;
+  top: 10%;
+  z-index: 2;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 100px;
+  left: 6%;
+  right: 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 5;
+}
+
+.hero-description {
+  max-width: 340px;
+}
+
+.hero-description span {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--gold);
+}
+
+.hero-description h2 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.hero-description p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.explore-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 26px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.4s;
+}
+
+.explore-button:hover {
+  background: var(--gold);
+  color: #080808;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: 3px;
+  z-index: 5;
+}
+
+.scroll-indicator svg {
+  animation: bounce 1.8s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(7px); }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 800px;
+  }
+
+  .hero-tag {
+    top: 110px;
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  .hero-title {
+    top: 36%;
+    font-size: clamp(48px, 13vw, 95px);
+    letter-spacing: -2px;
+  }
+
+  .perfume-scene {
+    top: 10%;
+    height: 58%;
+  }
+
+  .hero-bottom {
+    bottom: 85px;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .hero-description h2 {
+    font-size: 32px;
+  }
+
+  .ring-one {
+    width: 300px;
+    height: 300px;
+  }
+
+  .ring-two {
+    width: 380px;
+    height: 380px;
+  }
+}
